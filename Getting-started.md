@@ -4,15 +4,11 @@ To get started on doing data analysis in Python, you'll first need to install so
 
 You'll also install `git`, which keeps track of changes and revisions to your code.  You'll use `git` extensively during your final project, but we'll install it now so you can get started using it. 
 
-For detailed instructions on installation, select your operating system below: 
-
-- Windows
-- MacOS
-- Linux
+Proceed to [Installation](../Installation) for detailed instructions.
 
 # Running JupyterLab
 
-If the installation above proceeded successfully, you'll be able to run JupyterLab, a program that lets you write Python code in a notebook format.  A notebook contains code as well as text and equations.  It's a nice way to annotate your code and present your results in a self-contained way.  All of your assignments will be submitted as JupyterLab notebooks.
+If the installation was successful, you'll be able to run JupyterLab, a program that lets you write Python code in a notebook format.  A notebook can contain code as well as text, plots, and equations.  It's a nice way to annotate your code and present your results in a self-contained format.  All of your assignments will be submitted as JupyterLab notebooks.
 
 To run JupyterLab, first open a Anaconda Prompt (Windows) or a terminal (MacOS and Linux), then activate your `phys201` environment, which should have been set up during installation:
 ```
@@ -26,6 +22,6 @@ A new tab or window should open in your web browser with the JupyterLab interfac
 
 # Testing your installation
 
-Download the test notebook, open it in JupyterLab, and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course.  It should be self-explanatory. You're not expected to understand all the calculations in the test notebook at this stage, but by the end of the course you will.
+Download and save the [test notebook](https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/test_notebook.ipynb) as `test_notebook.ipynb`.  Then in JupyterLab, navigate to the folder where you saved it and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course.  It should be self-explanatory. You're not expected to understand all the calculations in the test notebook at this stage, but by the end of the course you will.
 
 Take note of any errors that occur while you are executing it and report them to the course staff (or file an issue on GitHub!).  
