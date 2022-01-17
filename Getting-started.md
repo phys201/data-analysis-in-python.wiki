@@ -22,7 +22,7 @@ Then run
 ```
 jupyter-lab
 ```
-A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to it by going to (https://localhost:8888/lab)[https://localhost:8888/lab].  If you accidentally exited your web browser completely, you'll need to enter a token to get back to JupyterLab when you restart your browser.  The token is listed in your Anaconda Prompt (Windows) or terminal (MacOS and Linux) from which you started JupyterLab.  You might have to scroll back a bit to find it.
+A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to it by going to (https://localhost:8888/lab).  If you accidentally exited your web browser completely, you'll need to enter a token to get back to JupyterLab when you restart your browser.  The token is listed in your Anaconda Prompt (Windows) or terminal (MacOS and Linux) from which you started JupyterLab.  You might have to scroll back a bit to find it.
 
 # Testing your installation
 
