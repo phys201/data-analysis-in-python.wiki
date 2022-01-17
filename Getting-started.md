@@ -1,13 +1,31 @@
-We'll install the following:
-- Numerical analysis and scientific computing packages
-  - [numpy](https://numpy.org/)
-  - [scipy](https://scipy.org/)
-- Statistical inference frameworks
-  - [emcee](https://emcee.readthedocs.io/en/stable/): a useful Markov-chain Monte Carlo (MCMC) sampler
-  - [pymc3](https://docs.pymc.io/en/v3/): a powerful statistical modeling and MCMC package
-- Plotting and visualization
-  - [matplotlib](https://matplotlib.org/): general plotting framework
-  - [seaborn](https://seaborn.pydata.org/): statistical data visualization
-  - [arviz](https://arviz-devs.github.io/arviz/index.html): visualization and analysis of MCMC sampling results
+# Software installation
+
+To get started on doing data analysis in Python, you'll first need to install some software on your computer.  You'll install Python along with several packages that will be useful for data analysis. Specifically, we'll install packages for numerical and scientific computing packages (`numpy`, `scipy', and 'pandas'), for plotting and visualization (`matplotlib`, `seaborn`, and `arviz`), and for Bayesian inference (`emcee` and `pymc3`). These packages also have several other packages that they depend on, which will be installed when you follow the instructions linked below.  With these packages installed you'll be all set to do all of the assignments in the course.
+
+You'll also install `git`, which keeps track of changes and revisions to your code.  You'll use `git` extensively during your final project, but we'll install it now so you can get started using it. 
+
+For detailed instructions on installation, select your operating system below: 
+
+- Windows
+- MacOS
+- Linux
+
+# Running JupyterLab
+
+If the installation above proceeded successfully, you'll be able to run JupyterLab, a program that lets you write Python code in a notebook format.  A notebook contains code as well as text and equations.  It's a nice way to annotate your code and present your results in a self-contained way.  All of your assignments will be submitted as JupyterLab notebooks.
+
+To run JupyterLab, first open a Anaconda Prompt (Windows) or a terminal (MacOS and Linux), then activate your `phys201` environment, which should have been set up during installation:
+```
+conda activate phys201
+```
+Then run
+```
+jupyter-lab
+```
+A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to it by going to [https://localhost:8888/lab].
+
+# Testing your installation
+
+Download the test notebook, open it in JupyterLab, and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course.  It should be self-explanatory.  Take note of any errors that occur while you are executing it and report them to the course staff (or file an issue on GitHub!).  
 
 
