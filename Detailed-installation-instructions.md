@@ -12,7 +12,7 @@ Run the installer and install.  This will take a few minutes.  Afterward, Python
 
 ## Install packages needed for data analysis
 
-We will set up a new [environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) that contains all of the packages you will need for the course assignments.  Download the <a href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-windows.yml" download>windows environment file</a> and save.  Then open an Anaconda prompt window.  Change to the directory where you put your environment file.  For example, if you saved the file in `C:\Users\me\Downloads`, then type
+We will set up a new [environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) that contains all of the packages you will need for the course assignments.  Download the <a id="raw-url" href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-windows.yml" download>windows environment file</a> and save.  Then open an Anaconda prompt window.  Change to the directory where you put your environment file.  For example, if you saved the file in `C:\Users\me\Downloads`, then type
 ```
 cd C:\Users\me\Downloads
 ```
@@ -20,4 +20,4 @@ Then run
 ```
 conda env create -f windows-environment.yml
 ```
-This may take a few minutes.  Once conda completes the installation successfully, close the Anaconda prompt and open a new one.  Proceed to Running JupyterLab.
+This may take a few minutes.  Once conda completes the installation successfully, close the Anaconda prompt and open a new one.  Proceed to [Running JupyterLab](https://github.com/phys201/data-analysis-in-python/wiki/Getting-started#running-jupyterlab).
