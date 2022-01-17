@@ -22,10 +22,10 @@ Then run
 ```
 jupyter-lab
 ```
-A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to it by going to [https://localhost:8888/lab].
+A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to it by going to (https://localhost:8888/lab)[https://localhost:8888/lab].  If you accidentally exited your web browser completely, you'll need to enter a token to get back to JupyterLab when you restart your browser.  The token is listed in your Anaconda Prompt (Windows) or terminal (MacOS and Linux) from which you started JupyterLab.  You might have to scroll back a bit to find it.
 
 # Testing your installation
 
-Download the test notebook, open it in JupyterLab, and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course.  It should be self-explanatory.  Take note of any errors that occur while you are executing it and report them to the course staff (or file an issue on GitHub!).  
+Download the test notebook, open it in JupyterLab, and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course.  It should be self-explanatory. You're not expected to understand all the calculations in the test notebook at this stage, but by the end of the course you will.
 
-
+Take note of any errors that occur while you are executing it and report them to the course staff (or file an issue on GitHub!).  
