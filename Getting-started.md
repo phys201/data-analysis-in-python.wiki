@@ -4,7 +4,7 @@ To get started on doing data analysis in Python, you'll first need to install so
 
 You'll also install `git`, which keeps track of changes and revisions to your code.  You'll use `git` extensively during your final project, but we'll install it now so you can get started using it. 
 
-Proceed to [Installation](../Installation) for detailed instructions.
+Proceed to [Installation](../wiki/Installation) for detailed instructions.
 
 # Running JupyterLab
 
