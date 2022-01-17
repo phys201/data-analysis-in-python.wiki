@@ -31,11 +31,10 @@ Run the installer and install.  This will take a few minutes.  Afterward, Python
 
 Notes:
 
-- If you have previously installed Anaconda, make sure your installation is up to date by opening an Anaconda prompt Windows) or terminal (MacOS and Linux) and typing
+- If you have previously installed Anaconda, make sure your installation is up to date by opening an Anaconda prompt (Windows) or terminal (MacOS and Linux) and typing
    ```
    conda update -n base conda
    ```
-   before proceeding.
 
 - If you run the installer on a recent Mac with Apple Silicon hardware (the M1 chip), you may be asked whether you want to install Rosetta.  Say "yes".  Rosetta translates Intel-based machine code to code that the new M1 processor can run.  Anaconda currently does not have a native M1 build, so Rosetta is necessary to get it to install.  You can nonetheless run native M1 code by following the tips we've added below.
     
@@ -47,16 +46,16 @@ Download the environment file corresponding to your operating system and save it
 
 - <a href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-windows.yml" download>Environment file for Windows</a>.
 - <a href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-macos.yml" download>Environment file for MacOS</a>. Should work for all Macs, either Intel-based or Apple Silicon-based (M1).
-- <a href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-macos-m1.yml" download>Environment file for Macs with M1 chip</a>.  This version is experimental but should lead to better performance on the M1 than the environment listed above (about 20-100% speedup in sampling based on our crude tests).  It uses packages that are compiled and optimized for the M1 chip (note that this environment will therefore not work on Intel-based Macs).  You might encounter some bugs along the way, since the Python packages that are compiled for the M1 aren't as well tested.
+- <a href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-macos-m1.yml" download>Environment file for Macs with M1 chip</a>.  This version is experimental but should lead to better performance on the M1 than the environment listed above&mdash;about 20-100% speedup in sampling based on our crude tests.  It uses packages that are compiled and optimized for the M1 chip (note that this environment will therefore not work on Intel-based Macs).  You might encounter some bugs along the way, since the Python packages that are compiled for the M1 aren't as well tested.
 - <a href="https://raw.githubusercontent.com/phys201/data-analysis-in-python/main/environments/environment-macos.yml" download>Linux environment file</a>. Currently the same as the MacOS environment file.
 
-Then open an Anaconda prompt (Windows) or a terminal (MacOS and Linux).  Change to the directory where you put "environment.yml":
+Then open an Anaconda prompt (Windows) or a terminal (MacOS and Linux).  Change to the directory where you put `environment.yml`:
 
-- Windows: for example, if you saved the file in `C:\Users\me\Downloads`, then type
+- Windows: for example, if you saved the file in `C:\Users\me\Downloads`, type
    ```
    cd C:\Users\me\Downloads
    ```
-- MacOS and Linux: For example, if you saved the file to your Downloads folder, then type
+- MacOS and Linux: for example, if you saved the file to your Downloads folder, type
    ```
    cd ~/Downloads
    ```
