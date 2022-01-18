@@ -2,7 +2,7 @@
 
 ## Windows
 
-Make sure your system is up-to-date by running Windows Update.  These instructions have been tested on Windows 10, though we expect them to work on Windows 11 as well.
+Make sure your system is up-to-date by running Windows Update.  These instructions have been tested on Windows 10 and Windows 11.
 
 ## MacOS 
 
