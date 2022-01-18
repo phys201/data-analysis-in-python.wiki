@@ -22,6 +22,6 @@ A new tab or window should open in your web browser with the JupyterLab interfac
 
 # Testing your installation
 
-Download and save the [test notebook](../../releases/latest/download/test_notebook.ipynb).  Then in JupyterLab, navigate to the folder where you saved it and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course. You're not expected to understand all the code or methods in the test notebook at this stage, but by the end of the course you will.
+Download and save the [test notebook](../releases/latest/download/test_notebook.ipynb).  Then in JupyterLab, navigate to the folder where you saved it and execute all of the cells (you can do this by hitting shift-return on each notebook cell).  The notebook tests most of the software you will use in the course. You're not expected to understand all the code or methods in the test notebook at this stage, but by the end of the course you will.
 
 Take note of any errors that occur while you are executing it and report them to the course staff (or file an issue on GitHub!).  
