@@ -11,3 +11,5 @@ This error might also occur if you are running a recent (11th generation or late
 Open an Anaconda prompt and run `conda activate phys201`
 3. Type `conda remove m2w64-toolchain`
 4. Try running the test notebook again.  If you get an import error when loading `arviz` and/or `pymc3`, then from your prompt, run `pip install pymc3` and `pip install arviz`.  If you don't get any errors, you don't need to run this last step.
+
+Alternatively, if you are running an 11th gen Intel processor or later, you can try the environment file [here](https://github.com/pymc-devs/pymc/issues/4937#issuecomment-1023429443) to get things working.
