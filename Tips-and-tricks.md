@@ -44,7 +44,19 @@ with pm.Model() as ar1:
 ```
 This revision of the model turns the timeseries into a _latent_ variable (a vector of values) which you sample from, then marginalize over.  You can adapt this _latent-variable_ approach to other types of timeseries models and other types of noise.
 
-# emcee
+## Multimodal posteriors
+
+You can check for multimodality by using the [sequential Monte Carlo sampler](https://docs.pymc.io/en/v3/pymc-examples/examples/samplers/SMC2_gaussians.html).
+
+## Model comparison
+
+The [sequential Monte Carlo sampler](https://docs.pymc.io/en/v3/pymc-examples/examples/samplers/SMC2_gaussians.html) is a tempered sampler that can be used to calculate Bayes factors, marginal likelihoods, and odds ratios.  The sampler automatically calculates the log of the marginal likelihood, as explained in [the documentation notebook](https://docs.pymc.io/en/v3/pymc-examples/examples/diagnostics_and_criticism/Bayes_factor.html#Sequential-Monte-Carlo).
+
+# `emcee`
+
+## Model comparison
+
+You can do model comparison in `emcee` through thermodynamic integration using the [parallel tempered sampler](https://emcee.readthedocs.io/en/v2.2.1/user/pt/).  The sampler was removed in version 3 but is available in version 2.2.1, which is installed by default in the `phys201` environment.
 
 # Editing the wiki:
 
