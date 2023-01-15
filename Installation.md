@@ -6,7 +6,7 @@ Make sure your system is up-to-date by running Windows Update.  These instructio
 
 ## MacOS 
 
-First make sure you are running the latest version of MacOS available for your computer.  These instructions have been tested only on Monterey (version 12) and Ventura (version 13).  In our experience, it can be tricky to get `pymc` working with MacOS version 10.15 or earlier.  To update, go to the Apple menu, click on System Preferences, and then click on Software Update.
+First make sure you are running the latest version of MacOS available for your computer.  These instructions have been tested only on Monterey (version 12) and Ventura (version 13).  If you are running MacOS 11 or earlier, it may be difficult to get `pymc` working.  To update, go to the Apple menu, click on System Preferences, and then click on Software Update.
 
 Next make sure you have the Xcode command-line tools installed.  Open a terminal and type 
 ```
@@ -31,12 +31,12 @@ Run the installer and install.  This will take a few minutes.  Afterward, Python
 
 Notes:
 
+- If you have a recent Mac with Apple Silicon hardware (an M1 or M2 chip), make sure to download the correct installer. Scroll down to the bottom of the page and choose the installer called &ldquo;64-Bit (M1) Graphical Installer (484 MB)&rdquo;. Make sure that the downloaded file has &ldquo;arm64&rdquo; in the filename.  If it has &ldquo;x86_64&rdquo; in the filename, the installer is for an older Intel-based Mac.  The Intel-based version will install on an M1 or M2 Mac, but all your code will run much more slowly because your computer is using Rosetta to translate the Intel-based machine code to code that the new M1/M2 processors can run. You'll want to avoid this situation by choosing the M1 installer (the default download from the Anaconda website might not be the correct one).
+
 - If you have previously installed Anaconda, make sure your installation is up to date by opening an Anaconda prompt (Windows) or terminal (MacOS and Linux) and typing
    ```
    conda update -n base conda
    ```
-
-- If you run the installer on a recent Mac with Apple Silicon hardware (the M1 or M2 chip), you may be asked whether you want to install Rosetta.  Say "yes".  Rosetta translates Intel-based machine code to code that the new M1/M2 processors can run.  Anaconda currently does not have a native M1 build, so Rosetta is necessary to get it to install.  You can nonetheless run native M1 code by following the tips we've added below.
     
 # Install packages needed for data analysis
 
