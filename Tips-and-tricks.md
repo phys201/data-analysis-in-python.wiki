@@ -1,4 +1,4 @@
-#  Statistical modeling in `pymc3` 
+#  Statistical modeling in `pymc` 
 
 ## Fitting multidimensional data sets
 
@@ -15,13 +15,13 @@ If you have data in which there are a variable number of observations at each va
 
 ## Modeling fluctuating systems
 
-Sometimes you want to analyze data that comes from a stochastic process like Brownian motion.  You might want to infer the decay time of the fluctuations or the diffusion coefficient.  The usual approach is to calculate some function like the autocorrelation function or mean-square displacement from the data, then fit that function.  But this approach makes it tricky to calculate the uncertainties, and it bins or averages over most of the data.  A more effective approach is to model the fluctuations and fit that model directly to the data.  `pymc3` has a `timeseries` [module](https://docs.pymc.io/en/v3/api/distributions/timeseries.html) that you can use to model various kinds of stochastic processes, including Gaussian random walks and autoregressive processes. 
+Sometimes you want to analyze data that comes from a stochastic process like Brownian motion.  You might want to infer the decay time of the fluctuations or the diffusion coefficient.  The usual approach is to calculate some function like the autocorrelation function or mean-square displacement from the data, then fit that function.  But this approach makes it tricky to calculate the uncertainties, and it bins or averages over most of the data.  A more effective approach is to model the fluctuations and fit that model directly to the data.  `pymc` has a `timeseries` [module](https://docs.pymc.io/en/v3/api/distributions/timeseries.html) that you can use to model various kinds of stochastic processes, including Gaussian random walks and autoregressive processes. 
 
 Say you want to calculate the decay time for a fluctuating process. If the process has a single decay time, you can model it as an autoregressive process of order 1 (see [example](https://docs.pymc.io/en/v3/pymc-examples/examples/time_series/AR.html)). Or say you want to calculate a diffusion coefficient from a trajectory of a particle.  You can model the trajectory as a [`GaussianRandomWalk`](https://docs.pymc.io/en/latest/api/distributions/generated/pymc.GaussianRandomWalk.html).
 
 ## Modeling fluctuations with measurement noise
 
-The distributions in the `timeseries` [module](https://docs.pymc.io/en/v3/api/distributions/timeseries.html) can be used either as likelihood functions or priors.  To model a fluctuating timeseries with measurement noise, you can use a hierarchical model in which you specify the timeseries as a _prior_ (rather than a likelihood), and then specify your likelihood function based on your measurement noise.  For example, to model an AR(1) process in `pymc3` _without_ measurement noise, you would use
+The distributions in the `timeseries` [module](https://docs.pymc.io/en/v3/api/distributions/timeseries.html) can be used either as likelihood functions or priors.  To model a fluctuating timeseries with measurement noise, you can use a hierarchical model in which you specify the timeseries as a _prior_ (rather than a likelihood), and then specify your likelihood function based on your measurement noise.  For example, to model an AR(1) process in `pymc` _without_ measurement noise, you would use
 ```python
 with pm.Model() as ar1:
     # AR(1) coefficient (if less than 1, process is stationary)
