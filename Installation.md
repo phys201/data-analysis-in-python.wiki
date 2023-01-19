@@ -46,7 +46,6 @@ Download the environment file corresponding to your operating system and save it
 
 - <a href="../releases/latest/download/environment-windows.yml" download>Environment file for Windows</a>.
 - <a href="../releases/latest/download/environment-macos.yml" download>Environment file for MacOS</a>. Should work for all Macs, either Intel-based or Apple Silicon-based (M1).
-- <a href="../releases/latest/download/environment-macos-m1.yml" download>Environment file for Macs with M1 chip</a>.  This version is experimental but should lead to better performance on the M1 than the environment listed above&mdash;about 20-100% speedup in sampling based on our crude tests.  It uses packages that are compiled and optimized for the M1 chip (note that this environment will therefore not work on Intel-based Macs).  You might encounter some bugs along the way, since the Python packages that are compiled for the M1 aren't as well tested.
 - <a href="../releases/latest/download/environment-macos.yml" download>Linux environment file</a>. Currently the same as the MacOS environment file.
 
 Then open an Anaconda prompt (Windows) or a terminal (MacOS and Linux).  Change to the directory where you put `environment.yml`:
