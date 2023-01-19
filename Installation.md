@@ -25,7 +25,7 @@ sudo apt install g++
 
 # Install Anaconda
 
-If you have not already installed Anaconda on your computer, download the individual edition of Anaconda from https://www.anaconda.com/products/individual.  This version is free and open-source, and you should not have to register or pay to download it (a window might pop up after download asking you to enter your email address, but you don't have to do this&mdash;the download is happening in the background).
+If you have not already installed Anaconda on your computer, download the individual edition of Anaconda from https://www.anaconda.com/products/individual (see note below if you are using a recent Mac with the M1 or M2 chip).  The individual edition is free and open-source, and you should not have to register or pay to download it (a window might pop up after download asking you to enter your email address, but you don't have to do this&mdash;the download is happening in the background).
 
 Run the installer and install.  This will take a few minutes.  Afterward, Python will be installed on your computer, along with standard packages.
 
