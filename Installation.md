@@ -42,7 +42,7 @@ Notes:
 
 We will set up a new [environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) that contains all of the packages you will need for the course assignments. This environment is named `phys201` by default. Keeping everything in its own environment ensures that what you run for the class doesn't affect any other Python programs you're working with (which live in separate environments).  Also, if anything breaks, you can always delete the `phys201` environment and reinstall it.  
 
-Download the <a href="../releases/latest/download/environment.yml" download>environment file</a> and save it as `environment.yml`. This environment file should work on all platforms.
+Download the <a href="../releases/latest/download/environment.yml" download>environment file</a> and save it as `environment.yml` (clicking on the link should automatically save the file). This environment file should work on all platforms.
 
 Then open an Anaconda prompt (Windows) or a terminal (MacOS and Linux).  Change to the directory where you put `environment.yml`:
 
