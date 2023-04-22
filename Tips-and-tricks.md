@@ -52,13 +52,17 @@ You can check for multimodality by using the [sequential Monte Carlo sampler](ht
 
 The [sequential Monte Carlo sampler](https://docs.pymc.io/en/v3/pymc-examples/examples/samplers/SMC2_gaussians.html) is a tempered sampler that can be used to calculate Bayes factors, marginal likelihoods, and odds ratios.  The sampler automatically calculates the log of the marginal likelihood, as explained in [the documentation notebook](https://docs.pymc.io/en/v3/pymc-examples/examples/diagnostics_and_criticism/Bayes_factor.html#Sequential-Monte-Carlo).
 
+## Models that rely on existing python code
+
+When your model relies on functions from other packages or codebases, these functions will often be written using `numpy` functions, and you may not want to re-implement the entire codebase in your `pymc` model.  You can instead use a [black-box likelihood function](https://www.pymc.io/projects/examples/en/latest/case_studies/blackbox_external_likelihood_numpy.html). Here you defined a `PyTensor Op` that wraps the function, so that you can use it with `pymc`.  The downside is that automatic differentiation won't work if you don't rewrite the function using `PyTensor` instead of `numpy` operations. But you will still be able to sample, albeit with a slower sampler than the NUTS sampler.
+
 # `emcee`
 
 ## Model comparison
 
 You can do model comparison in `emcee` through thermodynamic integration using the [parallel tempered sampler](https://emcee.readthedocs.io/en/v2.2.1/user/pt/).  The sampler was removed in version 3 but is available in version 2.2.1, which is installed by default in the `phys201` environment.
 
-# Editing the wiki:
+# Editing the wiki
 
 - GitHub wiki [strips the html download attribute](https://stackoverflow.com/a/46938081) from links, so while you can link to the raw content of a file in the repository, clicking on the link will generally display the file in the user's browser.  The user then has to manually save the file or right click the link and choose "Save as..." One way to get around this problem is to create a new release, upload the files to be linked as assets, and link to each asset using the relative link format `../releases/latest/download/[filename]`.
 
