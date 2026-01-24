@@ -2,13 +2,13 @@
 
 ## Windows
 
-Make sure your system is up-to-date by running Windows Update.  These instructions have been tested on Windows 10 and Windows 11.
+Make sure your system is up-to-date by running Windows Update.  These instructions have been tested on Windows 11 Pro.
 
 ## MacOS 
 
-First make sure you are running the latest version of MacOS available for your computer.  These instructions have been tested only on Monterey (version 12) and Ventura (version 13).  If you are running MacOS 11 or earlier, it may be difficult to get `pymc` working.  To update, go to the Apple menu, click on System Preferences, and then click on Software Update.
+First make sure you're running the latest version of MacOS.  These instructions have been tested only on Tahoe (version 26).  They might work on earlier versions.  If not, update MacOS by going to the Apple menu, click on System Preferences, and then click on Software Update.
 
-Next make sure you have the Xcode command-line tools installed.  Open a terminal and type 
+Next, make sure you have the Xcode command-line tools installed.  Open a terminal and type 
 ```
 xcode-select --install
 ```
@@ -16,35 +16,46 @@ This will install the command-line tools.  You might get an error saying the too
 
 Note that you do *not* need to install the full Xcode system (which takes up many gigabytes of space and a long time to download).  You just need the Xcode command-line tools, which will provide you with a C++ compiler (needed for `pymc`) and `git`, among other useful tools.
 
-## Linux
+## Linux (including Windows Subsystem for Linux)
 
 You'll need to install a C++ compiler.  On Debian-based distributions (Debian, Ubuntu, Pop_OS!, etc), do
 ```
 sudo apt install g++
 ```
 
-# Install Anaconda
+# Install Miniforge
 
-If you have not already installed Anaconda on your computer, download the individual edition of Anaconda from https://www.anaconda.com/products/individual (see note below if you are using a recent Mac with the M1 or M2 chip).  The individual edition is free and open-source, and you should not have to register or pay to download it (a window might pop up after download asking you to enter your email address, but you don't have to do this&mdash;the download is happening in the background).
+If you haven't already installed Miniforge on your computer, download the Miniforge installer from https://conda-forge.org/download/.  Miniforge is free and open source software.  Remember to pick the correct installer for your computer architecture (see Notes).  
 
-Run the installer and install.  This will take a few minutes.  Afterward, Python will be installed on your computer, along with standard packages.
+- On Windows, run the installer by double-clicking on the downloaded file.  Make sure to check the box that says &ldquo;create shortcuts&rdquo;.
+
+- On MacOS and Linux, open a terminal window and navigate to the folder with the downloaded installer:
+     ```
+     cd ~/Downloads
+     ```
+  Then run
+     ```
+     bash Miniforge3-$(uname)-$(uname -m).sh
+     ```
+   
+The installation will take a few minutes.  Afterward, Python will be installed on your computer, along with standard packages.
 
 Notes:
 
-- If you have a recent Mac with Apple Silicon hardware (an M1 or M2 chip), make sure to download the correct installer. Scroll down to the bottom of the page and choose the installer called &ldquo;64-Bit (M1) Graphical Installer (484 MB)&rdquo;. Make sure that the downloaded file has &ldquo;arm64&rdquo; in the filename.  If it has &ldquo;x86_64&rdquo; in the filename, the installer is for an older Intel-based Mac.  The Intel-based version will install on an M1 or M2 Mac, but all your code will run much more slowly because your computer is using Rosetta to translate the Intel-based machine code to code that the new M1/M2 processors can run. You'll want to avoid this situation by choosing the M1 installer (the default download from the Anaconda website might not be the correct one).
+- If you have a recent Mac (made anytime in the last 5 years), you will almost certainly want to download the &ldquo;arm64 (Apple Silicon)&rdquo; version.  While the &ldquo;x86_64 (Intel)&rdquo; version will install and run on Macs with Apple Silicon (M1, M2, M3, M4, M5 processors), all your code will run much more slowly because your computer is using Rosetta to translate the Intel-based machine code to code that your computer can run.
 
-- If you have previously installed Anaconda, make sure your installation is up to date by opening an Anaconda prompt (Windows) or terminal (MacOS and Linux) and typing
+- If you have previously installed Miniforge, make sure your installation is up to date by opening an Miniforge prompt (Windows) or terminal (MacOS and Linux) and typing
    ```
    conda update -n base conda
    ```
     
 # Install packages needed for data analysis
 
-We will set up a new [environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) that contains all of the packages you will need for the course assignments. This environment is named `phys201` by default. Keeping everything in its own environment ensures that what you run for the class doesn't affect any other Python programs you're working with (which live in separate environments).  Also, if anything breaks, you can always delete the `phys201` environment and reinstall it.  
+We'll set up a new [environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) that contains all of the packages you will need for the course assignments. This environment is named `phys201` by default. Keeping everything in its own environment ensures that what you run for the class doesn't affect any other Python programs you're working with (which live in separate environments).  Also, if anything breaks, you can always delete the `phys201` environment and reinstall it.  
 
 Download the <a href="../releases/latest/download/environment.yml" download>environment file</a> and save it as `environment.yml` (clicking on the link should automatically save the file). This environment file should work on all platforms.
 
-Then open an Anaconda prompt (Windows) or a terminal (MacOS and Linux).  Change to the directory where you put `environment.yml`:
+Then open a Miniforge prompt (Windows) or a terminal (MacOS and Linux).  Change to the directory where you put `environment.yml`:
 
 - Windows: for example, if you saved the file in `C:\Users\me\Downloads`, type
    ```
@@ -60,7 +71,7 @@ Then run
 conda env create -f environment.yml
 ```
 
-This may take a few minutes.  Once conda completes the installation successfully, close the Anaconda prompt or terminal and open a new one.  
+This may take a few minutes.  Once conda completes the installation successfully, close the Miniforge prompt or terminal and open a new one.  
 
 # Installing `git`
 
@@ -68,7 +79,7 @@ We will use `git` for revision control, particularly during the final project. B
 
 - Windows: Download and install the latest version of Git for Windows from https://git-scm.com/download/win.
 - MacOS: `git` should have already been installed when you installed the Xcode command-line tools.
-- Linux: On Debian-based systems, run `sudo apt install git`. 
+- Linux (or Windows Subsystem for Linux): On Debian-based systems, run `sudo apt install git`. 
 
 You may also wish to install GitHub desktop, a GUI for working with `git` and GitHub (which you will use to collaborate on your final project).  Download it from https://desktop.github.com/ (MacOS and Windows only).
 
