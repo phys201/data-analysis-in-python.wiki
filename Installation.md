@@ -33,11 +33,16 @@ If you haven't already installed Miniforge on your computer, download the Minifo
      ```
      cd ~/Downloads
      ```
-  Then run
+  Then run the installer by typing
      ```
-     bash Miniforge3-$(uname)-$(uname -m).sh
+     bash [INSTALLER_NAME]
      ```
-   
+  where [INSTALLER_NAME] is the filename of the installer.  For example, if you downloaded the Apple Silicon version, type
+     ```
+     bash Miniforge3-Darwin-arm64.sh
+     ```
+  You'll be asked to accept the license agreement and confirm the installation location.  At the end, when you are asked &ldquo;Do you wish to update your shell profile to automatically initialize conda?&rdquo;, type &ldquo;yes&rdquo;.  Then close your terminal and open a new one. 
+
 The installation will take a few minutes.  Afterward, Python will be installed on your computer, along with standard packages.
 
 Notes:
