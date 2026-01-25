@@ -10,7 +10,7 @@ Proceed to [Installation](../wiki/Installation) for detailed instructions.
 
 If the installation was successful, you'll be able to run JupyterLab, a program that lets you write Python code in a notebook format.  A notebook can contain code as well as text, plots, and equations.  It's a nice way to annotate your code and present your results in a self-contained format.  All of your assignments will be submitted as JupyterLab notebooks.
 
-To run JupyterLab, first open a Anaconda Prompt (Windows) or a terminal (MacOS and Linux), then activate your `phys201` environment, which should have been set up during installation:
+To run JupyterLab, first open a Miniforge Prompt (Windows) or a terminal (MacOS and Linux), then activate your `phys201` environment, which should have been set up during installation:
 ```
 conda activate phys201
 ```
@@ -18,7 +18,7 @@ Then run
 ```
 jupyter-lab
 ```
-A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to JupyterLab by going to http://localhost:8888/lab.  If you accidentally exit your web browser completely, you'll need to enter a token to get back to JupyterLab when you restart your browser.  The token is listed in your Anaconda Prompt (Windows) or terminal (MacOS and Linux) from which you started JupyterLab.  You might have to scroll back a bit to find it.
+A new tab or window should open in your web browser with the JupyterLab interface.  If you accidentally close the tab, you should be able to get back to JupyterLab by going to http://localhost:8888/lab.  If you accidentally exit your web browser completely, you'll need to enter a token to get back to JupyterLab when you restart your browser.  The token is listed in your Miniforge Prompt (Windows) or terminal (MacOS and Linux) from which you started JupyterLab.  You might have to scroll back a bit to find it.
 
 # Testing your installation
 
